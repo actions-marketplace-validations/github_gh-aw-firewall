@@ -28,7 +28,7 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v4
 
       - name: Setup Node.js
-        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: '20'
           cache: 'npm'
@@ -52,7 +52,7 @@ jobs:
 
       - name: Upload npm audit SARIF to GitHub Security tab
         if: always()
-        uses: github/codeql-action/upload-sarif@f68537f3d8a6955880f700730943f8a754454193 # v4
+        uses: github/codeql-action/upload-sarif@7bac640ac6f64ac363059485c29a32930e1abf66 # v4
         with:
           sarif_file: npm-audit-main.sarif
           category: npm-audit-main
@@ -81,7 +81,7 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v4
 
       - name: Setup Node.js
-        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: '24'
           cache: 'npm'
@@ -108,7 +108,7 @@ jobs:
 
       - name: Upload npm audit SARIF to GitHub Security tab
         if: always()
-        uses: github/codeql-action/upload-sarif@f68537f3d8a6955880f700730943f8a754454193 # v4
+        uses: github/codeql-action/upload-sarif@7bac640ac6f64ac363059485c29a32930e1abf66 # v4
         with:
           sarif_file: npm-audit-docs.sarif
           category: npm-audit-docs
